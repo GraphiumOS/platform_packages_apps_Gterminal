@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Terminal</string>
+    <string name="enable_title">Enable shell access</string>
+    <string name="enable_message">This starts a background service that runs commands with the shell user, the same access as adb shell. Only enable it if you understand the risk. You can turn it off at any time.</string>
+    <string name="enable">Enable</string>
+    <string name="cancel">Cancel</string>
+    <string name="disable">Disable</string>
+    <string name="authenticate">Confirm your screen lock to enable the terminal</string>
+    <string name="disabled_hint">Shell access is off. Tap Enable to turn it on.</string>
+    <string name="session_ended">[session ended, exit %1$d]</string>
+    <string name="new_session">New session</string>
+    <string name="run_script">Run script</string>
+    <string name="menu">More options</string>
+    <!-- A tab of the terminal, for session number %1$d. -->
+    <string name="session_tab">Shell %1$d</string>
+
+    <!-- Auto-complete & Commands Guide -->
+    <string name="back">Back</string>
+    <string name="commands_guide">Commands guide</string>
+    <string name="commands_guide_subtitle">Tap Insert to send into active shell</string>
+    <string name="search_commands_hint">Search commands, flags, or examples…</string>
+    <string name="no_commands_match">No matching commands found.</string>
+    <string name="copy">Copy</string>
+    <string name="insert">Insert</string>
+    <string name="copied_toast">Copied: %1$s</string>
+    <string name="scanning_path_bins">Scanning device PATH executables…</string>
+    <string name="path_bins_header">Showing %1$d executables found in device PATH</string>
+    <string name="path_bins_truncated">Showing first %1$d of %2$d executables. Narrow your search to filter.</string>
+    <string name="autocomplete_on">Auto-complete bar: On</string>
+    <string name="autocomplete_off">Auto-complete bar: Off</string>
+
+    <!-- Volume & Directory Restrictions -->
+    <string name="directory_restrictions">Volume &amp; dir restrictions</string>
+    <string name="restrictions_subtitle">Read / Write / Execute access per volume &amp; path</string>
+    <string name="enforce_restrictions">Enforce R/W/X restrictions in Terminal</string>
+    <string name="restrictions_note">Android &amp; SELinux enforce kernel-level limits for uid=2000 (shell). Gterminal rules add customizable Read, Write, and Execute guards per mounted volume and directory.</string>
+    <string name="refresh_probe">Refresh live OS permissions</string>
+    <string name="add_custom_path">Add custom path</string>
+    <string name="add_custom_path_message">Enter an absolute directory or volume path and choose allowed operations:</string>
+    <string name="remove_custom_path">Remove custom path</string>
+    <string name="add">Add</string>
+    <string name="invalid_path_error">Path must start with /</string>
+    <string name="filter_paths_hint">Filter volumes or directories (e.g. /data, /sdcard)…</string>
+    <string name="preset_standard">Standard</string>
+    <string name="preset_read_only">Safe Read-Only</string>
+    <string name="preset_strict">Strict</string>
+    <string name="preset_applied">Applied preset: %1$s</string>
+    <string name="section_volumes">Mounted Volumes &amp; Partitions (%1$d)</string>
+    <string name="section_directories">Directories &amp; Custom Paths (%1$d)</string>
+    <string name="no_paths_match">No volumes or directories match your filter.</string>
+    <string name="probe_daemon_off">Terminal daemon is off — enable terminal to inspect live OS permissions.</string>
+    <string name="probe_running">Probing live shell (uid=2000) OS/SELinux permissions…</string>
+    <string name="probe_ready">Live shell (uid=2000) probe active · %1$d paths inspected</string>
+    <string name="probe_failed">Could not probe live OS permissions via termd.</string>
+    <string name="probe_checking">OS (uid=2000): probing…</string>
+    <string name="probe_unavailable">OS (uid=2000): enable terminal daemon to probe</string>
+    <string name="probe_not_present">OS (uid=2000): path not mounted or hidden</string>
+    <string name="os_restricts_warning">Allowed in Gterminal, but Android/SELinux currently restricts %1$s on %2$s</string>
+</resources>

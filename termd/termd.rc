@@ -1,0 +1,16 @@
+# termd runs as the shell uid and only while the user has switched the terminal
+# on (Gterminal sets persist.graphium.termd.enabled).
+service termd /system_ext/bin/termd
+    class main
+    user shell
+    group shell log readproc input inet sdcard_r sdcard_rw
+    socket termd stream 0666 shell shell
+    seclabel u:r:termd:s0
+    disabled
+    oneshot
+
+on property:persist.graphium.termd.enabled=1
+    start termd
+
+on property:persist.graphium.termd.enabled=0
+    stop termd

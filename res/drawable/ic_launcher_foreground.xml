@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle elevation shadow -->
+    <path
+        android:fillColor="#1A1B3B8C"
+        android:pathData="M37,33h34c4.42,0 8,3.58 8,8v30c0,4.42 -3.58,8 -8,8H37c-4.42,0 -8,-3.58 -8,-8V41C29,36.58 32.58,33 37,33z" />
+
+    <!-- Elevated White Terminal Window -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M37,31h34c4.42,0 8,3.58 8,8v30c0,4.42 -3.58,8 -8,8H37c-4.42,0 -8,-3.58 -8,-8V39C29,34.58 32.58,31 37,31z" />
+
+    <!-- Primary Indigo Window Header Strip -->
+    <path
+        android:fillColor="#FF2B5CE6"
+        android:pathData="M37,31h34c4.42,0 8,3.58 8,8v5H29v-5C29,34.58 32.58,31 37,31z" />
+
+    <!-- Header Window Dots -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M37.5,36A1.8,1.8 0,1 1,37.5 39.6A1.8,1.8 0,1 1,37.5 36z" />
+    <path
+        android:fillColor="#FFD4DEF7"
+        android:pathData="M43.5,36A1.8,1.8 0,1 1,43.5 39.6A1.8,1.8 0,1 1,43.5 36z M49.5,36A1.8,1.8 0,1 1,49.5 39.6A1.8,1.8 0,1 1,49.5 36z" />
+
+    <!-- Prompt Chevron ">" -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M39,53 L49,60.5 L39,68"
+        android:strokeColor="#FF1B3FA8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.4" />
+
+    <!-- Cursor Underscore "_" -->
+    <path
+        android:fillColor="#FF5B82F6"
+        android:pathData="M54,65h14c1.38,0 2.5,1.12 2.5,2.5v0c0,1.38 -1.12,2.5 -2.5,2.5H54c-1.38,0 -2.5,-1.12 -2.5,-2.5v0C51.5,66.12 52.62,65 54,65z" />
+</vector>

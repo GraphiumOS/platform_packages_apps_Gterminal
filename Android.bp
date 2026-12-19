@@ -1,0 +1,66 @@
+// GraphiumOS Terminal (com.graphium.terminal): a terminal emulator UI plus
+// `termd`, a small daemon that runs shells as the shell uid (like adb shell).
+// The daemon is off by default and started by init only while the user has
+// turned it on in the app (persist.graphium.termd.enabled). Included by
+// vendor/graphium/config/common.mk.
+
+cc_binary {
+    name: "termd",
+    srcs: ["termd/termd.cpp"],
+    shared_libs: [
+        "libbase",
+        "libcutils",
+        "libselinux",
+    ],
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+    init_rc: ["termd/termd.rc"],
+    system_ext_specific: true,
+}
+
+android_app {
+    name: "Gterminal",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    min_sdk_version: "24",
+    target_sdk_version: "36",
+
+    optimize: {
+        enabled: false,
+    },
+
+    static_libs: [
+        "androidx.core_core-ktx",
+        "androidx.annotation_annotation",
+    ],
+
+    required: [
+        "termd",
+        "privapp-permissions_gterminal",
+        "sysconfig_gterminal",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions_gterminal",
+    src: "privapp-permissions_com.graphium.terminal.xml",
+    sub_dir: "permissions",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "sysconfig_gterminal",
+    src: "sysconfig_com.graphium.terminal.xml",
+    sub_dir: "sysconfig",
+    filename_from_src: true,
+    system_ext_specific: true,
+}
